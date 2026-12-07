@@ -1,0 +1,151 @@
+dataset:
+  target_source: ESA_AGB
+  target_year: '2015_2022'
+  dataset_size: 38627
+missing_values:
+  system:index:
+    count: 0
+    percent: 0.0
+  mod13_detailed_qa:
+    count: 0
+    percent: 0.0
+  evi:
+    count: 0
+    percent: 0.0
+  mod15_fparlai_qc:
+    count: 0
+    percent: 0.0
+  fpar_fraction:
+    count: 0
+    percent: 0.0
+  landcover_igbp:
+    count: 0
+    percent: 0.0
+  lai_m2_m2:
+    count: 0
+    percent: 0.0
+  ndvi:
+    count: 0
+    percent: 0.0
+  mod13_summary_qa:
+    count: 0
+    percent: 0.0
+  agb_mg_ha:
+    count: 0
+    percent: 0.0
+  agb_sd_mg_ha:
+    count: 0
+    percent: 0.0
+  elevation_m:
+    count: 0
+    percent: 0.0
+  random:
+    count: 0
+    percent: 0.0
+  .geo:
+    count: 0
+    percent: 0.0
+  target_year:
+    count: 0
+    percent: 0.0
+  longitude:
+    count: 0
+    percent: 0.0
+  latitude:
+    count: 0
+    percent: 0.0
+  grid_col:
+    count: 0
+    percent: 0.0
+  grid_row:
+    count: 0
+    percent: 0.0
+  spatial_block_id:
+    count: 0
+    percent: 0.0
+  temporal_split:
+    count: 0
+    percent: 0.0
+  spatial_temporal_split:
+    count: 0
+    percent: 0.0
+  target_source:
+    count: 0
+    percent: 0.0
+sentinel_values:
+  system:index:
+    '-9999': 0
+    '-999': 0
+  mod13_detailed_qa:
+    '-9999': 0
+    '-999': 0
+  evi:
+    '-9999': 0
+    '-999': 0
+  mod15_fparlai_qc:
+    '-9999': 0
+    '-999': 0
+  fpar_fraction:
+    '-9999': 0
+    '-999': 0
+  landcover_igbp:
+    '-9999': 0
+    '-999': 0
+  lai_m2_m2:
+    '-9999': 0
+    '-999': 0
+  ndvi:
+    '-9999': 0
+    '-999': 0
+  mod13_summary_qa:
+    '-9999': 0
+    '-999': 0
+  agb_mg_ha:
+    '-9999': 0
+    '-999': 0
+  agb_sd_mg_ha:
+    '-9999': 0
+    '-999': 0
+  elevation_m:
+    '-9999': 0
+    '-999': 0
+  random:
+    '-9999': 0
+    '-999': 0
+  .geo:
+    '-9999': 0
+    '-999': 0
+  target_year:
+    '-9999': 0
+    '-999': 0
+  longitude:
+    '-9999': 0
+    '-999': 0
+  latitude:
+    '-9999': 0
+    '-999': 0
+  grid_col:
+    '-9999': 0
+    '-999': 0
+  grid_row:
+    '-9999': 0
+    '-999': 0
+  spatial_block_id:
+    '-9999': 0
+    '-999': 0
+  temporal_split:
+    '-9999': 0
+    '-999': 0
+  spatial_temporal_split:
+    '-9999': 0
+    '-999': 0
+  target_source:
+    '-9999': 0
+    '-999': 0
+uncertainty_summary:
+  mean: 102.82579542806845
+  median: 101.0
+  std: 52.55638084712485
+  p05: 19.0
+  p95: 191.0
+  max: 294.0

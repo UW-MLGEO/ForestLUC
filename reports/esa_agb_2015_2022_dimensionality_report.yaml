@@ -1,0 +1,28 @@
+dataset:
+  target_source: ESA_AGB
+  target_year: '2015_2022'
+  dataset_size: 38627
+N: 38627
+D: 6
+N_over_D: 6437.833333333333
+predictors:
+- ndvi
+- evi
+- lai_m2_m2
+- fpar_fraction
+- landcover_igbp
+- elevation_m
+variance_explained:
+- 0.9999618947585904
+- 2.60260483121279e-05
+- 1.2036638805438005e-05
+- 2.7482536230721243e-08
+- 1.011387145034464e-08
+- 4.957884046694841e-09
+cumulative_variance_explained:
+- 0.9999618947585904
+- 0.9999879208069026
+- 0.999999957445708
+- 0.9999999849282443
+- 0.9999999950421157
+- 0.9999999999999997
