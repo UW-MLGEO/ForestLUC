@@ -1,0 +1,49 @@
+agb_mg_ha:
+  min: 2.0
+  p05: 47.0
+  median: 186.0
+  p95: 298.0
+  max: 436.0
+ndvi:
+  min: 0.248
+  p05: 0.5630200000000001
+  median: 0.8156
+  p95: 0.8791
+  max: 0.9192
+evi:
+  min: 0.1341
+  p05: 0.33142000000000005
+  median: 0.5209
+  p95: 0.64027
+  max: 0.7187
+lai_m2_m2:
+  min: 0.2
+  p05: 0.8
+  median: 5.4
+  p95: 6.2
+  max: 25.5
+fpar_fraction:
+  min: 0.09
+  p05: 0.35000000000000003
+  median: 0.87
+  p95: 0.9
+  max: 2.5500000000000003
+elevation_m:
+  min: 1.0
+  p05: 33.30000000000001
+  median: 543.0
+  p95: 1659.0
+  max: 3052.0
+landcover_distribution:
+  2: 3980
+  8: 610
+  10: 100
+  11: 45
+  9: 43
+  14: 35
+  12: 12
+  1: 2
+dataset:
+  target_source: ESA_AGB
+  target_year: 2010
+  dataset_size: 4827

@@ -1,0 +1,28 @@
+dataset:
+  target_source: NASA_AGC
+  target_year: 2010
+  dataset_size: 4845
+N: 4845
+D: 6
+N_over_D: 807.5
+predictors:
+- ndvi
+- evi
+- lai_m2_m2
+- fpar_fraction
+- landcover_igbp
+- elevation_m
+variance_explained:
+- 0.999965728328791
+- 2.370788454588538e-05
+- 1.0525578390087806e-05
+- 2.4102078263220443e-08
+- 9.843249611026294e-09
+- 4.26294480158538e-09
+cumulative_variance_explained:
+- 0.999965728328791
+- 0.9999894362133369
+- 0.999999961791727
+- 0.9999999858938052
+- 0.9999999957370549
+- 0.9999999999999997

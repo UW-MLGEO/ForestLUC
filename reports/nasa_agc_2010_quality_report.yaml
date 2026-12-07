@@ -1,0 +1,129 @@
+dataset:
+  target_source: NASA_AGC
+  target_year: 2010
+  dataset_size: 4845
+missing_values:
+  pixel_id:
+    count: 0
+    percent: 0.0
+  longitude:
+    count: 0
+    percent: 0.0
+  latitude:
+    count: 0
+    percent: 0.0
+  target_source:
+    count: 0
+    percent: 0.0
+  target_year:
+    count: 0
+    percent: 0.0
+  ndvi:
+    count: 0
+    percent: 0.0
+  evi:
+    count: 0
+    percent: 0.0
+  lai_m2_m2:
+    count: 0
+    percent: 0.0
+  fpar_fraction:
+    count: 0
+    percent: 0.0
+  landcover_igbp:
+    count: 0
+    percent: 0.0
+  elevation_m:
+    count: 0
+    percent: 0.0
+  spatial_block_id:
+    count: 0
+    percent: 0.0
+  split:
+    count: 0
+    percent: 0.0
+  agb_carbon_mg_ha:
+    count: 0
+    percent: 0.0
+  agb_uncertainty_mg_ha:
+    count: 0
+    percent: 0.0
+sentinel_values:
+  pixel_id:
+    '-9999': 0
+    '-999': 0
+  longitude:
+    '-9999': 0
+    '-999': 0
+  latitude:
+    '-9999': 0
+    '-999': 0
+  target_source:
+    '-9999': 0
+    '-999': 0
+  target_year:
+    '-9999': 0
+    '-999': 0
+  ndvi:
+    '-9999': 0
+    '-999': 0
+  evi:
+    '-9999': 0
+    '-999': 0
+  lai_m2_m2:
+    '-9999': 0
+    '-999': 0
+  fpar_fraction:
+    '-9999': 0
+    '-999': 0
+  landcover_igbp:
+    '-9999': 0
+    '-999': 0
+  elevation_m:
+    '-9999': 0
+    '-999': 0
+  spatial_block_id:
+    '-9999': 0
+    '-999': 0
+  split:
+    '-9999': 0
+    '-999': 0
+  agb_carbon_mg_ha:
+    '-9999': 0
+    '-999': 0
+  agb_uncertainty_mg_ha:
+    '-9999': 0
+    '-999': 0
+uncertainty_summary:
+  mean: 33.98313821545649
+  median: 38.77005386352539
+  std: 19.338325887728026
+  p05: 0.4044229567050934
+  p95: 59.43609161376954
+  max: 100.49016571044922
+quality_flags:
+  mod13_summary_qa:
+    1.0: 2304
+    0.0: 1314
+    3.0: 1220
+    0.5: 4
+    2.0: 2
+    1.5: 1
+  mod15_fparlai_qc:
+    32.0: 2017
+    97.0: 843
+    105.0: 455
+    48.0: 341
+    40.0: 260
+    0.0: 208
+    72.5: 146
+    36.0: 145
+    8.0: 131
+    44.0: 130
+    101.0: 79
+    16.0: 35
+    4.0: 18
+    24.0: 18
+    64.5: 9
+    12.0: 5
+    68.5: 5
