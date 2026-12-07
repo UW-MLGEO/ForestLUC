@@ -19,6 +19,12 @@ env/
 # Generated datasets
 data/*.csv
 data/*.parquet
+
+!data/nasa_agc_2010.parquet
+!data/nasa_agc_2010_provenance.parquet
+!data/esa_agb_2010.parquet
+!data/esa_agb_2010_provenance.parquet
+
 data/*.feather
 
 # OS files
