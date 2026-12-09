@@ -46,12 +46,14 @@ folium = "*"
 scikit-image = "*"
 tqdm = "*"
 jupyterlab = "*"
-ipykernel = "*"
+ipykernel = ">=7.4.0,<8"
 ipywidgets = "*"
 jupytext = "*"
 pytest = "*"
 dask = ">=2026.7.1,<2027"
 s3fs = ">=2026.6.0,<2027"
+libpysal = ">=4.15.1,<5"
+esda = ">=2.10.0,<3"
 
 [pypi-dependencies]
 # The book's synthetic-data generators (`import mlgeo_synth`), used by the

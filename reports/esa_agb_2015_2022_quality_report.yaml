@@ -1,33 +1,12 @@
 dataset:
   target_source: ESA_AGB
   target_year: '2015_2022'
-  dataset_size: 38627
+  dataset_size: 36557
 missing_values:
   system:index:
     count: 0
     percent: 0.0
-  mod13_detailed_qa:
-    count: 0
-    percent: 0.0
-  evi:
-    count: 0
-    percent: 0.0
-  mod15_fparlai_qc:
-    count: 0
-    percent: 0.0
-  fpar_fraction:
-    count: 0
-    percent: 0.0
   landcover_igbp:
-    count: 0
-    percent: 0.0
-  lai_m2_m2:
-    count: 0
-    percent: 0.0
-  ndvi:
-    count: 0
-    percent: 0.0
-  mod13_summary_qa:
     count: 0
     percent: 0.0
   agb_mg_ha:
@@ -39,7 +18,25 @@ missing_values:
   elevation_m:
     count: 0
     percent: 0.0
+  evi:
+    count: 0
+    percent: 0.0
+  fpar_fraction:
+    count: 0
+    percent: 0.0
+  lai_fpar_valid_count:
+    count: 0
+    percent: 0.0
+  lai_m2_m2:
+    count: 0
+    percent: 0.0
+  ndvi:
+    count: 0
+    percent: 0.0
   random:
+    count: 0
+    percent: 0.0
+  vi_valid_count:
     count: 0
     percent: 0.0
   .geo:
@@ -76,28 +73,7 @@ sentinel_values:
   system:index:
     '-9999': 0
     '-999': 0
-  mod13_detailed_qa:
-    '-9999': 0
-    '-999': 0
-  evi:
-    '-9999': 0
-    '-999': 0
-  mod15_fparlai_qc:
-    '-9999': 0
-    '-999': 0
-  fpar_fraction:
-    '-9999': 0
-    '-999': 0
   landcover_igbp:
-    '-9999': 0
-    '-999': 0
-  lai_m2_m2:
-    '-9999': 0
-    '-999': 0
-  ndvi:
-    '-9999': 0
-    '-999': 0
-  mod13_summary_qa:
     '-9999': 0
     '-999': 0
   agb_mg_ha:
@@ -109,7 +85,25 @@ sentinel_values:
   elevation_m:
     '-9999': 0
     '-999': 0
+  evi:
+    '-9999': 0
+    '-999': 0
+  fpar_fraction:
+    '-9999': 0
+    '-999': 0
+  lai_fpar_valid_count:
+    '-9999': 0
+    '-999': 0
+  lai_m2_m2:
+    '-9999': 0
+    '-999': 0
+  ndvi:
+    '-9999': 0
+    '-999': 0
   random:
+    '-9999': 0
+    '-999': 0
+  vi_valid_count:
     '-9999': 0
     '-999': 0
   .geo:
@@ -143,9 +137,9 @@ sentinel_values:
     '-9999': 0
     '-999': 0
 uncertainty_summary:
-  mean: 102.82579542806845
+  mean: 102.14880870968625
   median: 101.0
-  std: 52.55638084712485
-  p05: 19.0
+  std: 52.8581227248663
+  p05: 18.0
   p95: 191.0
   max: 294.0
