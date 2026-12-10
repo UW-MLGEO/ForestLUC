@@ -8,4 +8,16 @@
   13: Urban and built-up
   4: Deciduous broadleaf forest
 
-  
+  2: 28401
+  8: 5710
+  10: 1082
+  9: 555
+  11: 371
+  14: 233
+  12: 186
+  4: 9
+  1: 7
+  6: 3
+
+  Top five transitions:
+['8 → 2', '2 → 8', '8 → 10', '10 → 8', '9 → 8']
